@@ -1,0 +1,9 @@
+VAR_CONFIG
+	::Program:ContatorGeral AT %IX."X20CM8281".DigitalInput01;
+	::Program:BotaoEmergencia AT %IX."X20CM8281".DigitalInput02;
+	::Program:TemperaturaDaAgua_I AT %IW."X20CM8281".AnalogInput01;
+	::Program:ChaveEstaticaPWM_I AT %QW."X20CM8281".AnalogOutput01;
+	::Program:HabilitaInversor AT %QX."X20CM8281a".DigitalOutput01;
+	::Program:SensorNivel_I AT %IW."X20CM8281a".AnalogInput01;
+	::Program:ComandoInversor_I AT %QW."X20CM8281a".AnalogOutput01;
+END_VAR

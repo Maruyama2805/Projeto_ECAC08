@@ -1,0 +1,28 @@
+VAR
+	R_TRIG_01 : r_trig;
+	ContatorGeral : BOOL;
+	BotaoEmergencia : BOOL;
+	TemperaturaDaAgua_I : INT;
+	TemperaturaDaAgua_R : REAL;
+	ChaveEstaticaPWM_R : REAL;
+	HabilitaInversor : BOOL; (*Liga inversor/bomba*)
+	SensorNivel_R : REAL; (*Sensor de nível to tanque*)
+	ComandoInversor_I : INT; (*Determina vazão da bomba*)
+	SensorNivel_I : INT;
+	Controle_Nivel : MTBasicsPID; (*Controle PID do nível*)
+	Controle_Temp : MTBasicsPID; (*Controle PID da temperatura*)
+	SetpointNivel_R : REAL; (*Nível de entrada, em cm*)
+	SetpointNivel_I : INT; (*Nível de fato passado, inteiro*)
+	ComandoInversor_R : REAL; (*Vazão real da bomba*)
+	SetpointTemp_R : REAL; (*Temp. de entrada, em ºC*)
+	SetpointTemp_I : INT; (*Temp. de entrada, inteiro*)
+	ChaveEstaticaPWM_I : INT;
+	Saida_Temp : REAL; (*Saída do controlador de temp. para MappView*)
+	Saida_Nivel : REAL; (*Saída do controlador de nível  para MappView*)
+	Temp_Simulada_R : REAL;
+	Ts : REAL;
+	Nivel_Simulado_R : REAL;
+	ModoSimulacao : BOOL;
+	LigaNivel : BOOL;
+	LigaTemp : BOOL;
+END_VAR

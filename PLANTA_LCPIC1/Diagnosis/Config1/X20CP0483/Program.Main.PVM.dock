@@ -1,0 +1,15 @@
+WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Program 
+Position X=0 Y=0 Width=0 Height=0 TabWidth Name=250 Type=0 Scope=0 Force=0 Index=9 ASCIIString=0
+                                    name                                     type force                                                            value level type len format place expand specs
+                         BotaoEmergencia                                     BOOL    1 "                                                           FALSE"    0    1    1    2    1    0         
+                      ChaveEstaticaPWM_R                                     REAL    0 "                                                             0.0"    0    8    1   10    1    0         
+                           ContatorGeral                                     BOOL    1 "                                                           FALSE"    0    1    1    2    1    0         
+                        HabilitaInversor                                     BOOL    3 "                                                           FALSE"    0    1    1    2    1    0         
+                               R_TRIG_01                                   r_trig    0 "                                                               *"    0   24    1    0    1    1         
+                                     CLK                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       Q                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       M                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                           SensorNivel_I                                      INT    1 "                                                           22821"    0    3    1   10    1    0         
+                           SensorNivel_R                                     REAL    0 "                                                      20.5621529"    0    8    1   10    1    0         
+                     TemperaturaDaAgua_I                                      INT    1 "                                                            8457"    0    3    1   10    1    0         
+                     TemperaturaDaAgua_R                                     REAL    0 "                                                      27.3387146"    0    8    1   10    1    0         

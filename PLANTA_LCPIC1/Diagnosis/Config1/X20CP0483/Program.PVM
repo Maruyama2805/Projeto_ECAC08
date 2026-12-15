@@ -1,0 +1,15 @@
+WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Program 
+Position X=0 Y=0 Width=0 Height=0 TabWidth Name=200 Type=100 Scope=60 Force=60 Index=4 ASCIIString=0
+                                    name                                     type force                                                            value level type len format place expand specs
+                                LigaTemp                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                      ChaveEstaticaPWM_R                                     REAL    0 "                                                             0.0"    0    8    1   10    1    0         
+                     TemperaturaDaAgua_R                                     REAL    0 "                                                           -15.2"    0    8    1   10    1    0         
+                          SetpointTemp_R                                     REAL    0 "                                                              30"    0    8    1   10    1    0         
+                         BotaoEmergencia                                     BOOL    0 "                                                            TRUE"    0    1    1    2    1    0         
+                           ContatorGeral                                     BOOL    0 "                                                            TRUE"    0    1    1    2    1    0         
+                           ModoSimulacao                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                        HabilitaInversor                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                       ComandoInversor_R                                     REAL    0 "                                                             0.0"    0    8    1   10    1    0         
+                               LigaNivel                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                           SensorNivel_R                                     REAL    0 "                                                           0.183"    0    8    1   10    1    0         
+                         SetpointNivel_R                                     REAL    0 "                                                             0.0"    0    8    1   10    1    0         

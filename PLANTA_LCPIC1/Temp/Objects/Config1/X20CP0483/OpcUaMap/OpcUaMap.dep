@@ -1,0 +1,7 @@
+$(AS_PROJECT_PATH)/Logical/Program/Variables.var
+$(AS_PROJECT_PATH)/Physical/Config1/X20CP0483/Cpu.sw
+$(AS_PROJECT_PATH)/Logical/Libraries/MTBasics/MTBasics.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/MTTypes/MTTypes.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/MTBasics/MTBasics.typ
+$(AS_PROJECT_PATH)/Logical/Libraries/runtime/runtime.fun
+$(AS_PROJECT_PATH)/Physical/Config1/X20CP0483/AccessAndSecurity/UserRoleSystem/Role.role
