@@ -1,8 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<?AutomationStudio Version="4.10.2.37"?>
-<ProjectSettings xmlns="http://br-automation.co.at/AS/ProjectSettings">
-  <ConfigurationManager ActiveConfigurationName="Config1" />
-  <Deployment Value="ActiveCpu" />
-  <ExportProject ExportFilePath="E:\PLANTA_LCPIC.zip" />
-  <Print Footer="%cPage: %p" Header="%lProject: %n%c%x" />
-</ProjectSettings>

@@ -1,0 +1,18 @@
+# B&R Automation Studio
+Temp/
+Binaries/
+Diagnosis/
+*.bak
+*.tmp
+*.user
+*.set
+
+# Elipse E3
+*.ldb
+*.log
+*.trc
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+*~
