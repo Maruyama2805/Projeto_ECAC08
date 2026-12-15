@@ -46,23 +46,35 @@ O sistema opera duas malhas de controle PID independentes com rigorosos intertra
 ### Equações de Escalonamento Analógico
 A partir das curvas de regressão linear obtidas dos dados experimentais de calibração disponibilizados na disciplina (com ajuste da temperatura restrito à faixa linear de $32\,^\circ\text{C}$ a $42\,^\circ\text{C}$):
 
-| Variável CLP | Tipo | Faixa | Equação de Conversão |
-| :--- | :--- | :--- | :--- |
-| `SensorNivel_I` | Entrada Analógica (`INT`) | $0\text{--}30\text{ cm}$ | $\text{Nível}_{\text{cm}} = (8{,}93 \times 10^{-4} \cdot \texttt{SensorNivel\_I}) + 0{,}183$ |
-| `TemperaturaDaAgua_I` | Entrada Analógica (`INT`) | $0\text{--}45\,^\circ\text{C}$ | $\text{Temp}_{^\circ\text{C}} = (5{,}03 \times 10^{-3} \cdot \texttt{TemperaturaDaAgua\_I}) - 15{,}2$ |
-| `ComandoInversor_R` | Saída Analógica (`REAL`) | $0\text{--}10\text{ V}$ | $\texttt{ComandoInversor\_I} = \text{REAL\_TO\_INT}(3276{,}7 \cdot \texttt{ComandoInversor\_R})$ |
-| `ChaveEstaticaPWM_R` | Saída Analógica (`REAL`) | $0\text{--}20\text{ mA}$ | $\texttt{ChaveEstaticaPWM\_I} = \text{REAL\_TO\_INT}(1638{,}35 \cdot \texttt{ChaveEstaticaPWM\_R})$ |
+* **Nível** — `SensorNivel_I` (entrada `INT`, faixa de $0$ a $30\text{ cm}$):
+  `Nivel_cm = 8.93e-4 * SensorNivel_I + 0.183`
+* **Temperatura** — `TemperaturaDaAgua_I` (entrada `INT`, faixa de $0$ a $45\,^\circ\text{C}$):
+  `Temperatura_C = 5.03e-3 * TemperaturaDaAgua_I - 15.2`
+* **Inversor** — `ComandoInversor_R` (saída `REAL`, faixa de $0$ a $10\text{ V}$):
+  `ComandoInversor_I = REAL_TO_INT(3276.7 * ComandoInversor_R)`
+* **Chave estática PWM** — `ChaveEstaticaPWM_R` (saída `REAL`, faixa de $0$ a $20\text{ mA}$):
+  `ChaveEstaticaPWM_I = REAL_TO_INT(1638.35 * ChaveEstaticaPWM_R)`
 
 ---
 
 ## Estrutura do Projeto no Repositório
 
 ```text
-├── AutomationStudio/          # Projeto completo do CLP B&R X20CP0483 (código ST, OpcUaMap.uad e hardware)
-├── ElipseE3/                  # Aplicação supervisória (.prj / .dom) com as 3 telas e Driver OPC UA
-├── Docs/                      # Relatório técnico em LaTeX, curvas de calibração e documentação
+.
+├── PLANTA_LCPIC1/             # Projeto do CLP B&R
+│   ├── PLANTA_LCPIC1.apj      # Arquivo principal do Automation Studio
+│   ├── Logical/               # Programa ST, variáveis e bibliotecas
+│   ├── Physical/              # Configuração de hardware
+│   └── Diagnosis/             # Arquivos de diagnóstico do projeto
+├── ProjetoLCPIC/              # Projeto supervisório do Elipse E3
+│   ├── ProjetoLCPIC.prj
+│   ├── ProjetoLCPIC.dom
+│   └── Data.mdb
+├── .gitignore
 └── README.md                  # Documentação geral do repositório
 ```
+
+As pastas geradas `Temp/` e `Binaries/` do Automation Studio são ignoradas pelo Git e, por isso, não fazem parte da árvore versionada.
 
 ---
 
