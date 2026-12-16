@@ -61,6 +61,7 @@ A partir das curvas de regressão linear obtidas dos dados experimentais de cali
 
 ```text
 .
+├── .gitignore
 ├── PLANTA_LCPIC1/             # Projeto do CLP B&R
 │   ├── PLANTA_LCPIC1.apj      # Arquivo principal do Automation Studio
 │   ├── Logical/               # Programa ST, variáveis e bibliotecas
@@ -70,8 +71,8 @@ A partir das curvas de regressão linear obtidas dos dados experimentais de cali
 │   ├── ProjetoLCPIC.prj
 │   ├── ProjetoLCPIC.dom
 │   └── Data.mdb
-├── .gitignore
-└── README.md                  # Documentação geral do repositório
+├── README.md                  # Documentação geral do repositório
+└── Relatorio_Projeto_ECAC08.pdf  # Relatório técnico completo
 ```
 
 As pastas geradas `Temp/` e `Binaries/` do Automation Studio são ignoradas pelo Git e, por isso, não fazem parte da árvore versionada.
